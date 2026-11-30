@@ -449,7 +449,7 @@ export default function PageAbout() {
                                         Subscribe to our Newsletter!
                                     </h4>
                                     <span className="fs-6 fw-medium" data-aos="fade-zoom-in" data-aos-delay={200}>
-                                        Join 52,000+ people on our newsletter
+                                        Join 52,000+ people on our newsletters
                                     </span>
                                     <NewsletterForm
                                         formClassName="input-group mb-3 mt-4 position-relative"
