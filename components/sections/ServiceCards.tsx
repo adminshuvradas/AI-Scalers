@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { services } from "@/util/services";
 
 export default function ServiceCards() {
@@ -15,25 +14,6 @@ export default function ServiceCards() {
 							</div>
 							<h5 className="my-3">{service.title}</h5>
 							<p className="mb-6">{service.description}</p>
-							<Link
-								href={`/services/${service.slug}`}
-								className="text-primary fs-7 fw-bold"
-							>
-								Learn More
-								<svg
-									className="ms-2"
-									xmlns="http://www.w3.org/2000/svg"
-									width={19}
-									height={18}
-									viewBox="0 0 19 18"
-									fill="none"
-								>
-									<path
-										d="M13.5633 4.06348L12.7615 4.86529L16.3294 8.43321H0.5V9.56716H16.3294L12.7615 13.135L13.5633 13.9369L18.5 9.00015L13.5633 4.06348Z"
-										fill="#111827"
-									/>
-								</svg>
-							</Link>
 						</div>
 					</div>
 				</div>

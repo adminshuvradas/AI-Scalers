@@ -76,13 +76,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-1.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">business</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Marketing Automation</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>
@@ -94,13 +91,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-2.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">Research</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Project Management</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>
@@ -112,13 +106,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-3.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">Social Media</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Social Media Management</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>
@@ -130,13 +121,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-1.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">business</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Marketing Automation</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>
@@ -148,13 +136,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-2.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">Research</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Project Management</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>
@@ -166,13 +151,10 @@ export default function FeaturesSecondary() {
 								<SwiperSlide className="swiper-slide">
 									<div className="card border-0 position-relative rounded-3 d-inline-flex card-hover">
 										<img className="rounded-top-3" src="/assets/imgs/features-7/img-3.png" alt="infinia" />
-										<Link href="#" className="position-absolute z-1 m-3 bg-primary-soft border border-2 border-white d-inline-flex rounded-pill px-3 py-1">
-											<span className="tag-spacing fs-7 fw-bold text-linear-2 ms-2 text-uppercase">Social Media</span>
-										</Link>
 										<div className="card-body bg-white p-6">
 											<h6 className="mb-3">Social Media Management</h6>
 											<p>As the SaaS industry continues to evolve, new trends are shaping the future of software delivery and consumption...</p>
-											<Link href="#" className="fw-bold text-primary d-inline-block pt-3 position-relative z-1">Keep Reading
+											<Link href="#" className="d-none">Keep Reading
 												<svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
 													<path className="fill-dark" d="M17.4177 0.417969L16.3487 1.48705L21.1059 6.24429H0V7.75621H21.1059L16.3487 12.5134L17.4177 13.5825L24 7.0002L17.4177 0.417969Z" fill="black" />
 												</svg>

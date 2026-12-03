@@ -40,7 +40,7 @@ export default async function PageBlog({ searchParams }: PageBlogProps) {
                                 <h3 className="ds-3 mt-3 mb-3">Our Latest Articles</h3>
                                 <span className="fs-5 fw-medium text-900">Explore the insights and trends shaping our industry</span>
                             </div>
-                            <div className="col-lg-auto">
+                            <div className="col-lg-auto d-none">
                                 <Link href="#" className="fw-bold text-primary btn bg-white hover-up shadow-2 mt-lg-0 mt-5 ms-lg-auto">
                                     Subscribe our newsletter
                                     <svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width={24} height={14} viewBox="0 0 24 14" fill="none">
