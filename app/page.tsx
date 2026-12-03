@@ -9,7 +9,7 @@ import LogoCloud from "@/components/sections/LogoCloud"
 import Newsletter from "@/components/sections/Newsletter"
 import Pricing from "@/components/sections/Pricing"
 import Services from "@/components/sections/Services"
-import Static from "@/components/sections/Static"
+import StaticPrimary from "@/components/sections/StaticPrimary"
 
 import Layout from "@/components/layout/Layout"
 
@@ -20,7 +20,7 @@ export default function Home() {
       <LogoCloud />
       <Services />
       <CtaPrimary />
-      <Static />
+      <StaticPrimary />
       <FeaturesSecondary />
       <CtaSecondary />
       <FeaturesPrimary />
