@@ -14,9 +14,9 @@ export default function Services() {
 						</div>
 						<h3 className="ds-3 my-3 fw-regular">
 							Let’s Discover Our Service
-							<span className=" fw-bold">Our Service <br className="d-none d-lg-inline" />
+							{/* <span className=" fw-bold">Our Service <br className="d-none d-lg-inline" />
 								Features</span>
-							Charter
+							Charter */}
 						</h3>
 					</div>
 					<div className="row mt-6 position-relative">
