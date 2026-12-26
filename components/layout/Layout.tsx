@@ -5,20 +5,6 @@ import BackToTop from "../elements/BackToTop";
 import Footer from "./footer/Footer";
 import Header from "./header/Header";
 
-export const metadata = {
-  metadataBase: new URL('https://aiscalers.agency/'), // Replace with your actual domain
-  alternates: {
-    canonical: './',
-  },
-}
-
-export default function RootLayout({ children }) {
-  return (
-    <html lang="en">
-      <body>{children}</body>
-    </html>
-  )
-}
 
 interface LayoutProps {
     footerStyle?: Number;
